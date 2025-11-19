@@ -3,4 +3,6 @@ try:
     oszto = int(input(f"mennyivel osszam el a {osztando}-es számot"))
     print(f"a két szám osztásának eredménye: {osztando / oszto}")
 except ZeroDivisionError:
-    print("nullával nem osztunk")
+    print(" ZeroDivision: nullával nem osztunk")
+except ValueError:
+    print("ValueError: nem számot adtál meg")
